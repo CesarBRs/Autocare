@@ -1,4 +1,4 @@
-const CACHE_NAME = 'autocare-v1';
+const CACHE_NAME = 'autocare-v2';
 const ASSETS = [
   './',
   './index.html',
